@@ -27,6 +27,11 @@ Creates a text object with a back shadow, Contains many parameters although all 
 
 **BEWARE CREATES 2 OBJECTS, MAKE SURE TO INCREASE ID FOR NEXT OBJECT BY 2**
 
+Optional variables:
+- ColourFG
+- ColourBG
+- Offset
+
 
 ### egpAdvTextAlign(ID,VertA,HorizA)
 
