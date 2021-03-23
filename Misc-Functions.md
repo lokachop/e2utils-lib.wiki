@@ -2,7 +2,7 @@
 
 
 ### Why use them?
-Generally helpful in some situations.
+- Generally helpful in some situations.
 
 ## Math-Related Functions
 
