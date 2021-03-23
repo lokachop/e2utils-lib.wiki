@@ -2,7 +2,9 @@
 
 
 ### Why use them?
-Simpler to read code, touch detection, scaling previously "unscalable" objects.
+- Simpler to read code
+- touch detection
+- scaling previously "unscalable" objects
 
 ## Generic functions
 ### egpScaleOutline(ID,Scale)
