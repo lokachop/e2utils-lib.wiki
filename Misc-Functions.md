@@ -1,4 +1,4 @@
-# This is a list of the current sound functions in the library.
+# This is a list of the current misc functions in the library.
 
 
 ### Why use them?
